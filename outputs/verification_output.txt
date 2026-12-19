@@ -1,0 +1,16 @@
+=== check_lean.sh ===
+Lean (version 4.35.0, release-platform, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'Retrograde.outer_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Retrograde.binding_subtraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Retrograde.secant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Retrograde.dot_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Retrograde.outer_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Retrograde.inner_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Retrograde.inner_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== python3 -I -B verify_pc5945.py ===
+Witness i=1023, R=[0.92,1.84], loss included, lower=-0.05912221578288
+Child lower bounds 0.15328147958309 0.01951513424658
+Inner leaves 2332, minimum lower bound 0.01802974064412 at i=739
+Outer rectangles 6485, minimum lower bound 0.00001097878208 at i=999
+PASS on all 1024 parameter intervals for shooting and both winding bounds
